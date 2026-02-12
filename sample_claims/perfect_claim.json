@@ -1,0 +1,22 @@
+{
+  "claim_id": "CLM-2024-12345",
+  "claim_amount": 85000,
+  "policy_start_date": "2024-01-01",
+  "claim_date": "2024-06-15",
+  "discharge_date": "2024-06-05",
+  "claim_submission_date": "2024-06-20",
+  "hospital_name": "Apollo Hospitals",
+  "room_rent_per_day": 4000,
+  "diagnosis": "Acute Appendicitis",
+  "treatment": "Appendectomy Surgery",
+  "num_previous_claims": 0,
+  "days_since_last_claim": 365,
+  "pre_existing_condition": false,
+  "duplicate_invoice": false,
+  "is_accident": false,
+  "policy_id": "POL987654321",
+  "patient_name": "Rajesh Kumar",
+  "admission_date": "2024-06-01",
+  "doctor_name": "Dr. Sharma",
+  "invoice_number": "INV-2024-5678"
+}

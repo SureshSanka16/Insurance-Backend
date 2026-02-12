@@ -1,0 +1,17 @@
+{
+  "claim_id": "CLM-2024-FRAUD-001",
+  "claim_amount": 550000,
+  "policy_start_date": "2024-09-01",
+  "claim_date": "2024-09-15",
+  "discharge_date": "2024-09-12",
+  "claim_submission_date": "2024-10-20",
+  "hospital_name": "Quick Care Clinic",
+  "room_rent_per_day": 12000,
+  "diagnosis": "Minor Fever",
+  "treatment": "Cardiac Surgery",
+  "num_previous_claims": 5,
+  "days_since_last_claim": 15,
+  "pre_existing_condition": false,
+  "duplicate_invoice": true,
+  "is_accident": false
+}

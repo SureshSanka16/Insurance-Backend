@@ -1,0 +1,18 @@
+{
+  "claim_id": "CLM-2024-REJECTED-001",
+  "claim_amount": 125000,
+  "policy_start_date": "2024-10-01",
+  "claim_date": "2024-10-15",
+  "discharge_date": "2024-10-12",
+  "claim_submission_date": "2024-10-25",
+  "hospital_name": "Fortis Healthcare",
+  "room_rent_per_day": 5000,
+  "diagnosis": "Chronic Diabetes",
+  "treatment": "Diabetes Management",
+  "num_previous_claims": 0,
+  "days_since_last_claim": 365,
+  "pre_existing_condition": true,
+  "duplicate_invoice": false,
+  "is_accident": false,
+  "comment": "This claim should be rejected due to pre-existing condition waiting period violation"
+}

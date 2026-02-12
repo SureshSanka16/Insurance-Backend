@@ -1,0 +1,35 @@
+# Core dependencies
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pydantic>=2.9.0
+
+# Data processing
+pandas>=2.2.0
+numpy<2.0.0,>=1.22.0
+
+# Machine Learning
+scikit-learn>=1.5.0
+xgboost>=2.1.0
+imbalanced-learn>=0.12.0
+
+# LangChain and LangGraph
+langchain>=0.3.0
+langgraph>=0.2.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+
+# Vector store and embeddings
+faiss-cpu>=1.9.0
+sentence-transformers>=3.0.0
+
+# Utilities
+python-multipart>=0.0.12
+joblib>=1.4.0
+requests>=2.32.0
+
+# OCR and Image Processing
+transformers>=4.44.0
+torch>=2.0.0
+pillow>=10.0.0
+easyocr>=1.7.0
+pymupdf>=1.23.0  # For PDF extraction

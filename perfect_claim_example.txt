@@ -1,0 +1,80 @@
+HEALTH INSURANCE CLAIM FORM
+
+========================================
+CLAIM INFORMATION
+========================================
+
+Claim ID: CLM-2024-12345
+Policy Number: POL123456789
+Invoice Number: INV-2024-5678
+
+========================================
+PATIENT INFORMATION
+========================================
+
+Patient Name: Rajesh Kumar
+Age: 45 years
+Contact: +91-9876543210
+Address: Mumbai, Maharashtra
+
+========================================
+HOSPITAL DETAILS
+========================================
+
+Hospital Name: Apollo Hospitals
+Doctor Name: Dr. Suresh Sharma
+Hospital Type: Network Hospital
+Location: Mumbai, India
+
+========================================
+ADMISSION DETAILS
+========================================
+
+Admission Date: 15/01/2024
+Discharge Date: 20/01/2024
+Total Days: 5 days
+
+========================================
+MEDICAL INFORMATION
+========================================
+
+Diagnosis: Acute Appendicitis
+Treatment: Appendectomy Surgery
+Surgery Type: Laparoscopic
+Complications: None
+
+========================================
+FINANCIAL DETAILS
+========================================
+
+Room Rent per Day: Rs. 4,000
+Total Room Charges: Rs. 20,000
+
+Doctor Consultation Fee: Rs. 5,000
+Surgery Charges: Rs. 35,000
+Anesthesia Charges: Rs. 8,000
+Medicines: Rs. 10,000
+Diagnostic Tests: Rs. 7,000
+
+Total Claim Amount: Rs. 85,000
+
+========================================
+ADDITIONAL INFORMATION
+========================================
+
+Pre-existing Condition: No
+Emergency Admission: Yes
+Accident Case: No
+
+Claim Submission Date: 22/01/2024
+
+========================================
+DECLARATION
+========================================
+
+I hereby declare that all information provided above is true and correct.
+
+Patient Signature: _______________
+Date: 22/01/2024
+
+Hospital Stamp: [APOLLO HOSPITALS]

@@ -1,0 +1,73 @@
+{
+  "policy_id": "HEALTH-2024-IND-123456",
+  "policy_holder": "Premium Health Coverage Plan",
+  "coverage_limit": 500000,
+  "deductible": 25000,
+  "co_payment_percentage": 10,
+  "waiting_period_days": 30,
+  "pre_existing_waiting_period_days": 730,
+  "room_rent_limit_per_day": 5000,
+  "icu_limit_per_day": 10000,
+  "max_surgery_limit": 200000,
+  "claim_submission_days_limit": 30,
+  "covered_treatments": [
+    "Hospitalization",
+    "Surgery",
+    "ICU",
+    "Daycare Procedures",
+    "Pre-hospitalization (60 days)",
+    "Post-hospitalization (90 days)",
+    "Ambulance",
+    "Diagnostic Tests",
+    "Room Rent",
+    "Doctor Consultation",
+    "Medicines",
+    "Physiotherapy",
+    "Chemotherapy",
+    "Dialysis",
+    "Organ Transplant",
+    "Cardiac Surgery",
+    "Joint Replacement",
+    "Cataract Surgery",
+    "Bariatric Surgery",
+    "Maternity (after 2 years)"
+  ],
+  "exclusions": [
+    "Cosmetic Surgery",
+    "Dental Treatment (Non-accidental)",
+    "Fertility Treatment",
+    "Experimental Treatment",
+    "Self-inflicted Injuries",
+    "War and Nuclear Risks",
+    "Pre-existing diseases (before 2 years)",
+    "HIV/AIDS",
+    "Addiction Treatment",
+    "Congenital Disorders",
+    "Non-allopathic Treatment"
+  ],
+  "network_hospitals": [
+    "Apollo Hospitals",
+    "Fortis Healthcare",
+    "Max Healthcare",
+    "Manipal Hospitals",
+    "Columbia Asia",
+    "Medanta",
+    "KIMS Hospital",
+    "Narayana Health",
+    "Kokilaben Hospital",
+    "Lilavati Hospital"
+  ],
+  "blacklisted_hospitals": [
+    "Quick Care Clinic",
+    "Easy Money Hospital",
+    "City Fraud Center",
+    "Rapid Claims Hospital"
+  ],
+  "sub_limits": {
+    "cataract_surgery": 40000,
+    "joint_replacement": 150000,
+    "hernia": 30000,
+    "hysterectomy": 50000,
+    "dialysis_per_session": 3000
+  }
+}

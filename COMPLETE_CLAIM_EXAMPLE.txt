@@ -1,0 +1,280 @@
+===============================================================================
+COMPLETE HEALTH INSURANCE CLAIM FORM - ALL FIELDS EXAMPLE
+===============================================================================
+
+This document shows the EXACT format needed for successful OCR extraction.
+Copy this format when creating your claim documents for PDF/image upload.
+
+===============================================================================
+
+HEALTH INSURANCE CLAIM FORM
+
+-------------------------------------------------------------------------------
+CLAIM INFORMATION
+-------------------------------------------------------------------------------
+Claim ID: CLM-2024-001
+Claim Number: CLM-2024-001
+Invoice Number: INV-2024-5678
+Policy Number: POL123456789
+Policy ID: POL123456789
+
+-------------------------------------------------------------------------------
+PATIENT INFORMATION
+-------------------------------------------------------------------------------
+Patient Name: Rajesh Kumar
+Patient: Rajesh Kumar
+Name: Rajesh Kumar
+Age: 45 years
+Gender: Male
+Contact: +91-9876543210
+
+-------------------------------------------------------------------------------
+HOSPITAL DETAILS
+-------------------------------------------------------------------------------
+Hospital Name: Apollo Hospitals
+Hospital: Apollo Hospitals
+Location: Mumbai, Maharashtra
+Doctor Name: Dr. Sharma
+Doctor: Dr. Sharma
+Treating Physician: Dr. Sharma
+
+-------------------------------------------------------------------------------
+ADMISSION & DISCHARGE DATES
+-------------------------------------------------------------------------------
+Admission Date: 15/01/2024
+Date of Admission: 15-01-2024
+Admitted On: 15 January 2024
+
+Discharge Date: 20/01/2024
+Date of Discharge: 20-01-2024
+Discharged On: 20 January 2024
+
+Total Days: 5 days
+
+-------------------------------------------------------------------------------
+MEDICAL INFORMATION
+-------------------------------------------------------------------------------
+Diagnosis: Acute Appendicitis
+Primary Diagnosis: Acute Appendicitis
+Medical Condition: Acute Appendicitis
+
+Treatment: Appendectomy Surgery
+Treatment Provided: Appendectomy Surgery
+Procedure: Appendectomy Surgery
+Surgery: Appendectomy
+
+-------------------------------------------------------------------------------
+FINANCIAL DETAILS
+-------------------------------------------------------------------------------
+Room Rent: Rs. 4,000 per day
+Room Charges: Rs. 4000 per day
+Room Rent Per Day: 4000
+
+Doctor Fees: Rs. 15,000
+Consultation Charges: Rs. 15000
+
+Surgery Charges: Rs. 45,000
+Operation Charges: Rs. 45000
+
+Medicine Costs: Rs. 8,000
+Medicines: Rs. 8000
+
+Diagnostic Tests: Rs. 5,000
+Lab Tests: Rs. 5000
+
+Other Charges: Rs. 8,000
+Miscellaneous: Rs. 8000
+
+-------------------------------------------------------------------------------
+TOTAL CLAIM AMOUNT
+-------------------------------------------------------------------------------
+Total Claim Amount: Rs. 85,000
+Claim Amount: Rs. 85000
+Total Amount: 85000
+Grand Total: Rs. 85,000
+
+-------------------------------------------------------------------------------
+CLAIM SUBMISSION
+-------------------------------------------------------------------------------
+Claim Date: 22/01/2024
+Claim Submission Date: 22-01-2024
+Date of Claim: 22 January 2024
+
+-------------------------------------------------------------------------------
+SIGNATURES
+-------------------------------------------------------------------------------
+Patient Signature: _________________
+Date: 22/01/2024
+
+Hospital Stamp: [HOSPITAL SEAL]
+
+===============================================================================
+END OF CLAIM FORM
+===============================================================================
+
+
+===============================================================================
+EXPECTED EXTRACTION RESULTS
+===============================================================================
+
+When you upload this document, the system should extract:
+
+✓ Claim ID: CLM-2024-001
+✓ Policy Number: POL123456789
+✓ Patient Name: Rajesh Kumar
+✓ Hospital Name: Apollo Hospitals
+✓ Doctor Name: Dr. Sharma
+✓ Admission Date: 15/01/2024
+✓ Discharge Date: 20/01/2024
+✓ Diagnosis: Acute Appendicitis
+✓ Treatment: Appendectomy Surgery
+✓ Room Rent: 4000
+✓ Claim Amount: 85000
+✓ Invoice Number: INV-2024-5678
+
+===============================================================================
+FIELD PATTERNS EXPLAINED
+===============================================================================
+
+The OCR parser looks for these patterns:
+
+1. POLICY NUMBER: "Policy Number:", "Policy ID:", "Policy No"
+2. PATIENT NAME: "Patient Name:", "Patient:", "Name:"
+3. HOSPITAL: "Hospital Name:", "Hospital:"
+4. DOCTOR: "Doctor Name:", "Dr.", "Doctor:"
+5. ADMISSION: "Admission Date:", "Admitted On:", "Date of Admission:"
+6. DISCHARGE: "Discharge Date:", "Discharged On:", "Date of Discharge:"
+7. DIAGNOSIS: "Diagnosis:", "Primary Diagnosis:", "Medical Condition:"
+8. TREATMENT: "Treatment:", "Treatment Provided:", "Procedure:", "Surgery:"
+9. ROOM RENT: "Room Rent:", "Room Charges:", "per day"
+10. CLAIM AMOUNT: "Total Claim Amount:", "Claim Amount:", "Total Amount:", "Grand Total:"
+11. INVOICE: "Invoice Number:", "Invoice No:", "Invoice ID:"
+
+===============================================================================
+TIPS FOR SUCCESSFUL OCR
+===============================================================================
+
+1. USE CLEAR LABELS
+   ❌ BAD: "Amount 85000" (unclear)
+   ✓ GOOD: "Total Claim Amount: Rs. 85,000" (clear label)
+
+2. USE STANDARD DATE FORMATS
+   ✓ GOOD: "15/01/2024" or "15-01-2024" or "15 January 2024"
+   ❌ BAD: "Jan 15" or "15th" (incomplete)
+
+3. INCLUDE RUPEE SYMBOL OR "Rs."
+   ✓ GOOD: "Rs. 85,000" or "₹85,000"
+   ✓ GOOD: "85000" (works but less clear)
+
+4. USE CONSISTENT SPACING
+   ✓ GOOD: "Hospital Name: Apollo Hospitals"
+   ❌ BAD: "Hospital:Apollo" (no space)
+
+5. ONE VALUE PER LINE
+   ✓ GOOD:
+   Patient Name: Rajesh Kumar
+   Age: 45 years
+   
+   ❌ BAD:
+   Patient Name: Rajesh Kumar, Age: 45
+
+===============================================================================
+VALIDATION REQUIREMENTS
+===============================================================================
+
+REQUIRED FIELDS (must be present):
+✓ claim_amount
+✓ hospital_name
+✓ diagnosis
+✓ treatment
+
+OPTIONAL FIELDS (recommended but not required):
+• policy_number
+• patient_name
+• admission_date
+• discharge_date
+• room_rent
+• doctor_name
+• invoice_number
+
+===============================================================================
+HOW TO CREATE YOUR PDF
+===============================================================================
+
+OPTION 1: Microsoft Word/Google Docs
+1. Copy the format above
+2. Replace with your actual claim data
+3. File → Save As → PDF
+4. Upload the PDF to /submit-claim-ocr
+
+OPTION 2: Python Script
+```python
+import fitz  # PyMuPDF
+
+doc = fitz.open()
+page = doc.new_page()
+
+claim_text = """
+HEALTH INSURANCE CLAIM FORM
+
+Policy Number: POL123456789
+Patient Name: Rajesh Kumar
+Hospital Name: Apollo Hospitals
+Doctor Name: Dr. Sharma
+
+Admission Date: 15/01/2024
+Discharge Date: 20/01/2024
+
+Diagnosis: Acute Appendicitis
+Treatment: Appendectomy Surgery
+
+Room Rent: Rs. 4,000 per day
+Total Claim Amount: Rs. 85,000
+
+Claim Date: 22/01/2024
+"""
+
+page.insert_textbox(fitz.Rect(50, 50, 545, 792), claim_text, fontsize=12)
+doc.save("my_claim.pdf")
+doc.close()
+```
+
+3. Run: python create_claim.py
+4. Upload my_claim.pdf to the API
+
+===============================================================================
+API REQUEST EXAMPLE
+===============================================================================
+
+curl -X POST "http://localhost:8000/submit-claim-ocr" \
+  -F "claim_file=@my_claim.pdf" \
+  -F "policy_id=POL123456789" \
+  -F "ocr_method=trocr"
+
+===============================================================================
+EXPECTED API RESPONSE
+===============================================================================
+
+{
+  "claim_id": "CLM-2024-001",
+  "decision": "APPROVED",
+  "payable_amount": 54000.0,
+  "fraud_probability": 0.12,
+  "risk_level": "Low Risk",
+  "extracted_claim": {
+    "claim_id": "CLM-2024-001",
+    "policy_number": "POL123456789",
+    "patient_name": "Rajesh Kumar",
+    "hospital_name": "Apollo Hospitals",
+    "doctor_name": "Dr. Sharma",
+    "admission_date": "2024-01-15",
+    "discharge_date": "2024-01-20",
+    "diagnosis": "Acute Appendicitis",
+    "treatment": "Appendectomy Surgery",
+    "room_rent": 4000.0,
+    "claim_amount": 85000.0,
+    "invoice_number": "INV-2024-5678"
+  }
+}
+
+===============================================================================

@@ -1,0 +1,68 @@
+{
+  "claim_id": "CLM-OCR-20260211225654",
+  "decision": "Rejected",
+  "payable_amount": 0.0,
+  "fraud_score": 0.0,
+  "anomaly_flag": 0,
+  "anomaly_score": 0.0,
+  "risk_level": "Unknown",
+  "fraud_indicators": [],
+  "coverage_issues": [
+    "Treatment 'Unknown' is not covered under policy"
+  ],
+  "explanation": "**Decision: Rejected**\nThis claim has been rejected due to the following reasons:\n- Treatment 'Unknown' is not covered under policy\n\n**Relevant Policy Clauses:**\n\n1. The following are NOT covered under this policy:\n\n2. HIV/AIDS:\nAny treatment related to HIV or AIDS is excluded.\n",
+  "payment_breakdown": {},
+  "ocr_metadata": {
+    "extraction_method": "trocr",
+    "text_length": 5,
+    "fields_extracted": [
+      "claim_id",
+      "policy_id",
+      "patient_name",
+      "hospital_name",
+      "diagnosis",
+      "treatment",
+      "claim_amount",
+      "room_rent_per_day",
+      "admission_date",
+      "discharge_date",
+      "doctor_name",
+      "invoice_number",
+      "claim_submission_date",
+      "claim_date",
+      "num_previous_claims",
+      "days_since_last_claim",
+      "pre_existing_condition",
+      "duplicate_invoice",
+      "is_accident",
+      "policy_start_date"
+    ],
+    "validation_passed": false,
+    "missing_fields": [
+      "claim_amount"
+    ]
+  },
+  "extracted_claim": {
+    "claim_id": "CLM-OCR-20260211225654",
+    "policy_id": null,
+    "patient_name": "Unknown Patient",
+    "hospital_name": "Unknown Hospital",
+    "diagnosis": "Unknown",
+    "treatment": "Unknown",
+    "claim_amount": 0.0,
+    "room_rent_per_day": 0.0,
+    "admission_date": null,
+    "discharge_date": null,
+    "doctor_name": null,
+    "invoice_number": null,
+    "claim_submission_date": "2026-02-11",
+    "claim_date": "2026-02-11",
+    "num_previous_claims": 0,
+    "days_since_last_claim": 365,
+    "pre_existing_condition": false,
+    "duplicate_invoice": false,
+    "is_accident": false,
+    "policy_start_date": "2023-01-01"
+  },
+  "processed_at": "2026-02-11T22:56:54.794306"
+}

@@ -1,0 +1,130 @@
+{
+  "test_claims": [
+    {
+      "name": "Low Risk - Normal Claim",
+      "claim": {
+        "claim_id": "CLM-LOW-001",
+        "claim_amount": 45000,
+        "policy_start_date": "2023-01-01",
+        "claim_date": "2024-06-15",
+        "discharge_date": "2024-06-10",
+        "claim_submission_date": "2024-06-15",
+        "hospital_name": "Apollo Hospitals",
+        "room_rent_per_day": 3000,
+        "diagnosis": "Acute Appendicitis",
+        "treatment": "Appendectomy Surgery",
+        "num_previous_claims": 1,
+        "days_since_last_claim": 180,
+        "pre_existing_condition": false,
+        "duplicate_invoice": false,
+        "is_accident": false
+      },
+      "expected": "Low Risk, Approved, ~₹32,500 payable"
+    },
+    {
+      "name": "Medium Risk - Moderate Fraud",
+      "claim": {
+        "claim_id": "CLM-MEDIUM-001",
+        "claim_amount": 120000,
+        "policy_start_date": "2023-06-01",
+        "claim_date": "2024-06-15",
+        "discharge_date": "2024-06-10",
+        "claim_submission_date": "2024-06-25",
+        "hospital_name": "City Hospital",
+        "room_rent_per_day": 6000,
+        "diagnosis": "Cardiac Issue",
+        "treatment": "Cardiac Surgery",
+        "num_previous_claims": 3,
+        "days_since_last_claim": 60,
+        "pre_existing_condition": false,
+        "duplicate_invoice": false,
+        "is_accident": false
+      },
+      "expected": "Medium Risk, Approved with monitoring"
+    },
+    {
+      "name": "High Risk - Strong Fraud Indicators",
+      "claim": {
+        "claim_id": "CLM-HIGH-001",
+        "claim_amount": 350000,
+        "policy_start_date": "2024-01-01",
+        "claim_date": "2024-02-01",
+        "discharge_date": "2024-01-28",
+        "claim_submission_date": "2024-02-15",
+        "hospital_name": "Suspicious Clinic",
+        "room_rent_per_day": 12000,
+        "diagnosis": "Complex Surgery",
+        "treatment": "Multiple Procedures",
+        "num_previous_claims": 5,
+        "days_since_last_claim": 15,
+        "pre_existing_condition": true,
+        "duplicate_invoice": true,
+        "is_accident": false
+      },
+      "expected": "High Risk, Manual Review Required"
+    },
+    {
+      "name": "Anomalous - Unusual Pattern",
+      "claim": {
+        "claim_id": "CLM-ANOMALY-001",
+        "claim_amount": 280000,
+        "policy_start_date": "2020-01-01",
+        "claim_date": "2024-06-15",
+        "discharge_date": "2024-06-10",
+        "claim_submission_date": "2024-06-16",
+        "hospital_name": "Specialty Hospital",
+        "room_rent_per_day": 9000,
+        "diagnosis": "Rare Disease",
+        "treatment": "Specialized Transplant Procedure",
+        "num_previous_claims": 0,
+        "days_since_last_claim": 1460,
+        "pre_existing_condition": false,
+        "duplicate_invoice": false,
+        "is_accident": false
+      },
+      "expected": "Medium Risk (Anomalous Pattern), Review recommended"
+    },
+    {
+      "name": "Critical - High Fraud + Anomaly",
+      "claim": {
+        "claim_id": "CLM-CRITICAL-001",
+        "claim_amount": 475000,
+        "policy_start_date": "2024-05-01",
+        "claim_date": "2024-05-10",
+        "discharge_date": "2024-05-08",
+        "claim_submission_date": "2024-06-01",
+        "hospital_name": "Unknown Hospital",
+        "room_rent_per_day": 15000,
+        "diagnosis": "Multiple Conditions",
+        "treatment": "Complex Multi-Organ Surgery",
+        "num_previous_claims": 7,
+        "days_since_last_claim": 5,
+        "pre_existing_condition": true,
+        "duplicate_invoice": true,
+        "is_accident": false
+      },
+      "expected": "Critical Investigation Required"
+    },
+    {
+      "name": "Rejected - Coverage Violation",
+      "claim": {
+        "claim_id": "CLM-REJECTED-001",
+        "claim_amount": 550000,
+        "policy_start_date": "2024-06-01",
+        "claim_date": "2024-06-05",
+        "discharge_date": "2024-06-03",
+        "claim_submission_date": "2024-06-06",
+        "hospital_name": "Apollo Hospitals",
+        "room_rent_per_day": 4000,
+        "diagnosis": "Emergency Surgery",
+        "treatment": "Complex Procedure",
+        "num_previous_claims": 0,
+        "days_since_last_claim": 365,
+        "pre_existing_condition": true,
+        "duplicate_invoice": false,
+        "is_accident": false
+      },
+      "expected": "Rejected - Coverage violations"
+    }
+  ]
+}
